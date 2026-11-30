@@ -263,18 +263,6 @@ export const socialPosts: SocialPost[] = [
     instagramUnsafeAspectRatio: true,
   },
   {
-    id: 'hard-to-buy-lose-the-sale',
-    text: 'Hard to buy? You lose the sale. If customers cannot find a price, a button or a way to pay in a few seconds, they leave. Make buying easy. #WebDesign',
-  },
-  {
-    id: 'orders-in-dms-one-place',
-    text: 'Still taking orders in DMs? A website with clear services, prices and one booking button keeps every order in one place. → ecstasytechnologies.com/contact',
-  },
-  {
-    id: 'one-message-to-start',
-    text: 'One message is all it takes to start. Tell us what your business does and what slows it down, and we will suggest what to build first. WhatsApp +233 54 285 5399',
-  },
-  {
     id: 'project-85-global-institute-mines-safety',
     text: 'New on our portfolio: the website for Global Institute Of Mines And Safety, built by Ecstasy Technologies. #WebDevelopment',
     image: '/project-images/tagett-1794674606038.webp',
@@ -293,14 +281,6 @@ export const socialPosts: SocialPost[] = [
     id: 'project-70-read-well-assessment-app',
     text: 'Read Well Assessment App: a web application built by Ecstasy Technologies. #WebDevelopment',
     image: '/project-images/tagett-1794672066220.webp',
-  },
-  {
-    id: 'prices-where-people-see-them',
-    text: 'Prices hidden? Shoppers, guests and patients scroll away. Put your price, or a starting price, where people can see it. Clear beats clever. #WebDesign',
-  },
-  {
-    id: 'homepage-rule-of-three',
-    text: 'A rule of three for your homepage: what you do, who it is for, and one button for the next step. Everything else can wait.',
   },
   {
     id: 'works-at-2am',
@@ -327,6 +307,31 @@ export const socialPosts: SocialPost[] = [
     text: 'Sleek Connect is live, a website built by Ecstasy Technologies. #WebDevelopment',
     image: '/project-images/tagett-1794672983284.webp',
     instagramUnsafeAspectRatio: true,
+  },
+  {
+    id: 'easy-wins-the-sale',
+    text: 'Asking for a price in a DM, or seeing it on a page: which is easier? Customers pick easy. Make your website the easy option. #WebDesign',
+  },
+  {
+    id: 'three-questions-before-building',
+    text: 'Three questions before you build a website: what should visitors do first, what makes them trust you, and how do they reach you? Answer these and the design gets simple.',
+  },
+  {
+    id: 'website-best-salesperson',
+    text: 'A website is not a brochure. It is a salesperson that answers the same questions every day, at any hour, and never gets tired.',
+  },
+  {
+    id: 'check-site-on-your-phone',
+    text: 'Before the busy season, open your own website on your phone. Can you find your prices, your hours and a way to contact you in a few seconds? #AccraBusiness',
+  },
+  {
+    id: 'start-with-the-repeated-task',
+    text: 'Thinking about business software? Start with the one task your team repeats most. Build that first, then grow from there. → ecstasytechnologies.com/contact',
+  },
+  {
+    id: 'project-73-mave-collection',
+    text: 'Mave Collection has a website built by Ecstasy Technologies. Have a look at the work. #WebDesign',
+    image: '/project-images/tagett-1794674748179.webp',
   },
 ];
 
