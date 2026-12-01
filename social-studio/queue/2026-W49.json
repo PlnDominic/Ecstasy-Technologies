@@ -48,8 +48,18 @@
       "caption": "Hiring a drilling company? Can you see their work? 🏗️\n\nAmor De Dios Drilling and Civil Engineering shows its services and real project photos online. Built by Ecstasy Technologies.\n\nTag a contractor who needs this.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #Construction #EcstasyTechnologies",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted-partial",
+      "posted": {
+        "tiktok": {
+          "job_id": "35de71b7-068c-4826-a085-aa0054ebb42a",
+          "status": "published",
+          "platform_post_id": "v_pub_url~v2-1.7714410442361309205"
+        },
+        "instagram": {
+          "job_id": "01dcbb0f-1c4c-470f-afea-4421eb26f467",
+          "status": "uploading (stuck at 30% after ~8 min; unconfirmed)"
+        }
+      }
     },
     {
       "day": "2026-12-02",
