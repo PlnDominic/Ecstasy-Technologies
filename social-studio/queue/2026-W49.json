@@ -106,7 +106,7 @@
       "caption": "Booking a hotel? Can you see the room and the price? 🏨\n\nJokran Hotel's site lists every room type with its price per night and a View Details button. Built by Ecstasy Technologies.\n\nComment WEBSITE if your hotel needs one.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #HotelsGhana #AccraBusiness #EcstasyTechnologies",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "posted-partial",
+      "status": "posted",
       "posted": {
         "tiktok": {
           "job_id": "8cc2ff25-2873-4694-b725-897002c5d9da",
@@ -115,7 +115,9 @@
         },
         "instagram": {
           "job_id": "9ba9e79e-868a-4ce1-9b94-3c3fa668ca9d",
-          "status": "uploading (stuck at 30% when checked)"
+          "status": "published",
+          "platform_post_id": "18137830096743312",
+          "url": "https://www.instagram.com/reel/Dgf0XhKtBNl/"
         }
       }
     },
