@@ -145,8 +145,10 @@
       "caption": "3 questions to ask before you hire a web developer. 💬\n\n1. Can I open your live work? 2. Who fixes it when it breaks? 3. Does it work on my phone?\n\nSave this, and send it to someone about to get a website.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #SmallBusinessGhana #EcstasyTechnologies",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "notified",
+      "posted": {
+        "notified": "2026-12-04"
+      }
     },
     {
       "day": "2026-12-05",
