@@ -26,7 +26,7 @@ CSS16 = """
 #eU { font-size:36px; font-weight:500; color:#6B6B6B; white-space:nowrap; font-family:'Jakarta'; }
 #eLogo { width:520px; mix-blend-mode:multiply; }
 """
-BODY16 = """<div class="abs syne" id="h1" style="font-size:200px">Made to</div><div class="abs syne" id="h2" style="font-size:200px">measure.</div><div class="abs syne" id="h3" style="font-size:150px">Sold online?</div>
+BODY16 = """<div class="abs syne" id="h1" style="font-size:200px">If you sell</div><div class="abs syne" id="h2" style="font-size:200px">gowns in DMs,</div><div class="abs syne" id="h3" style="font-size:150px">know this.</div>
 <div class="abs gimg" id="hg0"><img class="gimg" src="assets/mave/hf0030.png" style="height:1180px"></div>
 """ + ''.join(f'<div class="abs syne" id="gt{k}" style="color:{c};font-size:360px">{w}</div><div class="abs gimg" id="gg{k}"><img class="gimg" src="{p}"></div><div class="abs serif cap1" id="gn{k}">{n}</div><div class="abs fg cap2" id="gp{k}">{pr}</div>' for k, (w, n, pr, p, c) in enumerate(GOWNS)) + """
 <div class="abs fg" id="count">01 / 04</div><div class="abs rule" id="cr"></div>
@@ -94,7 +94,7 @@ CSS17 = """
 #eLogo { width:520px; background:#F2EBDD; border-radius:24px; padding:16px; }
 """
 ARCH = [(M + 'ruby-kente-mermaid.png', 'Browse'), (M + 'cocoa-kente-gown.png', 'Turn'), (M + 'ivory-ombre-drape.png', 'Order')]
-BODY17 = """<div class="abs fg" id="k">ECSTASY TECHNOLOGIES  ×  MAVE</div><div class="abs serif" id="t1">Still taking<br>orders<br><em>in DMs?</em></div>
+BODY17 = """<div class="abs fg" id="k">ECSTASY TECHNOLOGIES  ×  MAVE</div><div class="abs serif" id="t1">Why do people<br>still take<br>orders <em>in DMs?</em></div>
 """ + ''.join(f'<div class="abs arch" id="a{k}"><img src="{p}"></div><div class="abs fg nm" id="an{k}">{n}</div>' for k, (p, n) in enumerate(ARCH)) + """
 <div class="abs big" id="big">""" + ''.join(f'<img class="bf" src="assets/mave/hf{n}.png">' for n in ('0001', '0010', '0020', '0030', '0040', '0050', '0060')) + """</div>
 <div class="abs line" id="ln"></div>

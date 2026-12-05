@@ -74,7 +74,7 @@ CSS11 = """
 #brand em { font-style:normal; color:#7EE787; }
 """
 lines_html = ''.join(f'<div class="cl" id="cl{k}"><span class="ln">{k+1}</span><span class="tx"></span></div>' for k in range(len(CODE)))
-BODY11 = f"""<div class="abs" id="hook">Hard to buy?<br>You <em>lose the sale.</em></div>
+BODY11 = f"""<div class="abs" id="hook">POV: they can't<br>find the <em>buy button.</em></div>
 <div class="abs" id="ed"><div class="tabs"><div class="tab on">index.html</div><div class="tab">style.css</div></div><div id="code">{lines_html}</div></div>
 <div class="abs" id="term"><div id="t1"><span class="dim">$</span> npm run build</div><div id="t2" class="ok">✓ search, categories, quick add</div><div id="t3" class="ok">✓ MoMo and card checkout</div></div>
 <div class="abs" id="phone"><img id="pimg" src="assets/st-sleek-m.jpg"><div class="abs" id="isl"></div></div>
