@@ -166,8 +166,19 @@
       "caption": "Need a form from your district office? Can you download it online? 📄\n\nBia East District Assembly's site puts Explore Services and Download Forms on the first screen, with citizen services and contact details a tap away. Built by Ecstasy Technologies.\n\nTag someone who needs this.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #GhanaGovernment #EcstasyTechnologies",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted",
+      "posted": {
+        "tiktok": {
+          "job_id": "f7f3de33-9bbe-4747-a79e-8d4abb6e0620",
+          "platform_post_id": "v_pub_url~v2-1.7715894583263283221",
+          "status": "published"
+        },
+        "instagram": {
+          "job_id": "2f8635d1-fb7c-4110-b6cd-f69fab25d30d",
+          "url": "https://www.instagram.com/reel/Dgk99GUtR9e/",
+          "status": "published"
+        }
+      }
     },
     {
       "day": "2026-12-06",
