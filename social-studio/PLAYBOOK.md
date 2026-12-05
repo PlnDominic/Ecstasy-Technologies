@@ -63,6 +63,22 @@ Every video and post must use what motivates people to buy. Plan each piece agai
 
 Checklist before sending previews: hook is a question or frustration, one loss or contrast moment, a real proof visual, one CTA that feels easy, the brand name spoken slowly and clearly, nothing invented.
 
+## Viral hook library (source: @usevolume, TikTok/Instagram breakouts, 3 Dec 2026)
+Ten hook formats with the highest median reach vs the account's usual (figures are theirs, not ours; never quote them as our results). Rotate them; never use the same format two posts in a row. Talking head, skit and voiceover outperform slideshow/animation, so put a human voice or face first where Dominic agrees.
+
+1. POV: You [relatable situation] (11x). Ours: "POV: a customer wants to buy and your website makes them leave."
+2. [Thing] before and after [change] (11x). Ours: "Her shop before and after we built a website." Use real projects only.
+3. Day [N] of [chasing a goal] (9.7x). Ours: "Day 1 of building a business website in public." A series; only if Dominic commits to it.
+4. If you [situation], know this (9.6x). Ours: "If you sell on WhatsApp only, know this."
+5. Ranking every [choice] by [tier] (9.5x). Ours: "Ranking every way to take orders, from worst to best."
+6. I [did this] and [what happened] (8.9x). Ours: only with true outcomes.
+7. Why do people [common habit]? (8.8x). Ours: "Why do people still take orders in DMs?"
+8. Nobody tells you [hidden fact] (8.7x). Ours: "Nobody tells you what a website really costs you when it is slow."
+9. How to [get the result] (8.5x). Ours: "How to get customers to order without messaging you."
+10. [Item] for under [price] (8.4x). Only if Dominic confirms a real price; never invent one.
+
+Rules: hook in the first second as text on screen and spoken; no made-up stats; no em dashes; full name "Ecstasy Technologies".
+
 ## Content formats
 | Format | Type | How |
 |---|---|---|
