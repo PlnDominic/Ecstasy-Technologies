@@ -79,6 +79,8 @@ Ten hook formats with the highest median reach vs the account's usual (figures a
 
 Rules: hook in the first second as text on screen and spoken; no made-up stats; no em dashes; full name "Ecstasy Technologies".
 
+**Standing instruction (Dominic, 5 Dec 2026):** every new post, caption and video opens with one of these ten hook formats, rotated. The first line of the caption is the hook. Record the format used in the queue item as `hook_format`. If `queue/<week>.json` already exists when the Sunday batch runs, append new items instead of overwriting it.
+
 ## Content formats
 | Format | Type | How |
 |---|---|---|
