@@ -196,7 +196,7 @@
       "caption": "Applying to a school? Is it one tap? 🎒\n\nMoldGold School has Enroll Now on the first screen, then Apply Now, Photo Gallery and Contact Us, with phone and email easy to find. Built by Ecstasy Technologies.\n\nSave this.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #SchoolsGhana #EcstasyTechnologies",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "posted-partial",
+      "status": "posted",
       "posted": {
         "tiktok": {
           "job_id": "fa3d5e0d-3887-4a65-972d-ecf3157c7b07",
@@ -205,7 +205,8 @@
         },
         "instagram": {
           "job_id": "3a279a3e-ac29-4773-85bc-cee2713f0b5e",
-          "status": "uploading (stuck at 30% after ~8 min, not republished)"
+          "status": "published",
+          "url": "https://www.instagram.com/reel/DgnivtWi5pY/"
         }
       }
     }
