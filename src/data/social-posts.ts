@@ -333,6 +333,32 @@ export const socialPosts: SocialPost[] = [
     text: 'Mave Collection has a website built by Ecstasy Technologies. Have a look at the work. #WebDesign',
     image: '/project-images/tagett-1794674748179.webp',
   },
+  {
+    id: 'pov-cant-find-buy-button',
+    text: "POV: your customer is ready to pay, but can't find the buy button. A website should make buying the easiest thing on the page. Message us on WhatsApp: +233 54 285 5399",
+  },
+  {
+    id: 'if-you-sell-on-whatsapp-only',
+    text: 'If you sell on WhatsApp only, know this: customers cannot browse, compare or order without messaging you first. A website lets them do it on their own. #WebDevelopment',
+  },
+  {
+    id: 'why-still-take-orders-in-dms',
+    text: 'Why do people still take orders in DMs? It works at first, then the messages pile up. A simple order flow on your website keeps everything in one place.',
+  },
+  {
+    id: 'nobody-tells-you-slow-site',
+    text: 'Nobody tells you how many people leave a slow website before it loads. Test yours on your phone today. If you wait, they waited too. #WebDesign',
+  },
+  {
+    id: 'how-to-get-customers-to-order',
+    text: 'How to get customers to order without messaging you first: show your products, show the prices, and add one clear button. Need help? We build it. www.ecstasytechnologies.com',
+  },
+  {
+    id: 'project-77-cassvo-website',
+    text: 'Cassvo has a website built by Ecstasy Technologies. Have a look at the work. #WebDesign',
+    image: '/project-images/tagett-1794673984151.webp',
+    instagramUnsafeAspectRatio: true,
+  },
 ];
 
 // Picks the same entry all day, deterministically, no matter how many
