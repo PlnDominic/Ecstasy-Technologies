@@ -108,8 +108,10 @@
       "caption": "Nobody tells you what guests check first. 🏨\n\nOn Peravic Lodge's website, built by Ecstasy Technologies, guests see the room, the price per night and a Book Now button right away.\n\nRun a hotel or lodge? Tag someone who needs this.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #GhanaBusiness",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "notified",
+      "posted": {
+        "result": "notified"
+      }
     },
     {
       "day": "2026-12-11",
