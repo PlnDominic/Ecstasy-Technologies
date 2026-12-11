@@ -130,8 +130,17 @@
       "caption": "Why do people still take orders in DMs? 🤔\n\nBrowse. Turn. Order. Pick a design, send your measurements, and they stitch it to fit. Built by Ecstasy Technologies for Mave Collection.\n\nTell us in the comments: how do your customers order?\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #FashionGhana",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted",
+      "posted": {
+        "tiktok": {
+          "job_id": "f93bfa3e-e321-40f5-bb34-0fe2953c9dfa",
+          "platform_post_id": "v_pub_url~v2-1.7718121028795025429"
+        },
+        "instagram": {
+          "job_id": "ce68be0a-c7dc-4c63-9014-fb3ce86885b9",
+          "url": "https://www.instagram.com/reel/Dg0auMcBIyb/"
+        }
+      }
     },
     {
       "day": "2026-12-12",
