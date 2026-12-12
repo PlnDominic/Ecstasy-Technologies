@@ -167,8 +167,10 @@
       "caption": "If you run an NGO, know this. 🤝\n\nObuasi Links' website, built by Ecstasy Technologies, says who it is for, explains its purpose and invites people to join the network.\n\nWhat does your organisation's website say first? Tell us below.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #GhanaBusiness",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "notified",
+      "posted": {
+        "notified": "2026-12-12T19:00Z"
+      }
     },
     {
       "day": "2026-12-13",
