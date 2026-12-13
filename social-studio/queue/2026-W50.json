@@ -197,8 +197,10 @@
       "caption": "Why do donors leave some websites? 🤔\n\nMankind Foundation Ghana's website, built by Ecstasy Technologies, puts the mission first, shows real interventions and makes joining the cause one tap.\n\nTag someone who runs a foundation.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #GhanaBusiness",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "notified",
+      "posted": {
+        "notified": "2026-12-13T18:53Z (carousel sent to Dominic to post manually)"
+      }
     }
   ]
 }
