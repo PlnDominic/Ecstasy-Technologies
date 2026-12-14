@@ -359,6 +359,26 @@ export const socialPosts: SocialPost[] = [
     image: '/project-images/tagett-1794673984151.webp',
     instagramUnsafeAspectRatio: true,
   },
+  {
+    id: 'pov-guest-wants-room-tonight',
+    text: "POV: a guest wants a room tonight, but your website hides the price and the booking button. They will book somewhere else. Make it easy to see, easy to book.",
+  },
+  {
+    id: 'if-you-run-a-school-know-this',
+    text: 'If you run a school, know this: parents check your website before they visit. Show your programmes, your contact details and how to enrol. #WebDesign',
+  },
+  {
+    id: 'ranking-ways-to-take-orders',
+    text: 'Ranking ways to take orders, from worst to best: lost DMs, scattered chats, a website with a clear order button. Which one are you using today?',
+  },
+  {
+    id: 'nobody-tells-you-update-your-site',
+    text: 'Nobody tells you that a website needs care after launch. New prices, new photos, new services. Keep it current and customers keep trusting it.',
+  },
+  {
+    id: 'how-to-start-your-business-website',
+    text: 'How to start your business website: list what you sell, add clear photos, show prices where you can, and put your WhatsApp number on every page. We can build it. #WebDevelopment',
+  },
 ];
 
 // Picks the same entry all day, deterministically, no matter how many
