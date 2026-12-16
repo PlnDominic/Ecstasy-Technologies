@@ -79,8 +79,19 @@
       "caption": "Why do people still order souvenirs in DMs? 🎁\n\nOn Becca's Luxe, built by Ecstasy Technologies, every souvenir shows its price, there is a package for every occasion, and customers tap Order Now or request a custom order.\n\nStill taking orders in DMs? Send this to a gift shop owner.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #SouvenirsGhana",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted",
+      "posted": {
+        "tiktok": {
+          "job_id": "e290df35-783d-459e-8386-c70cd7d60903",
+          "platform_post_id": "v_pub_url~v2-1.7719975362444970005",
+          "status": "published"
+        },
+        "instagram": {
+          "job_id": "dcbfbe06-5cc6-4c0c-af59-537222d7795e",
+          "url": "https://www.instagram.com/reel/DhBSuZOBhu1/",
+          "status": "published"
+        }
+      }
     },
     {
       "day": "2026-12-17",
