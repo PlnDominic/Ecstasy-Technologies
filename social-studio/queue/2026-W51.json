@@ -118,8 +118,10 @@
       "caption": "How to get patients to book. 🦷\n\n3 steps, seen on GloWhite Dental Clinic's website, built by Ecstasy Technologies: put booking up top, a Book button on every treatment, and a price list patients can download.\n\nSave this for later.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #AccraBusiness #EcstasyTechnologies #DentalClinicGhana",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "notified",
+      "posted": {
+        "notified": "2026-12-17T18:55Z"
+      }
     },
     {
       "day": "2026-12-18",
