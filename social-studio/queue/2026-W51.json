@@ -140,8 +140,19 @@
       "caption": "Nobody tells you what a school website must show. 🎓\n\nBrainy Kings & Queens Montessori's site, built by Ecstasy Technologies, shows every stage from age 2.5, why families choose them with real campus photos, and Apply Now in one tap.\n\nRun a school? WhatsApp us, one message is all it takes.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #KumasiBusiness #EcstasyTechnologies #SchoolsInGhana",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted",
+      "posted": {
+        "tiktok": {
+          "job_id": "00871ccc-dc25-40e3-a48b-6dec42e25ea0",
+          "platform_post_id": "v_pub_url~v2-1.7720718788819257365",
+          "status": "published"
+        },
+        "instagram": {
+          "job_id": "6227d71c-cede-4f45-80cf-eef6a11f4c79",
+          "url": "https://www.instagram.com/reel/DhGcXWXBn-8/",
+          "status": "published"
+        }
+      }
     },
     {
       "day": "2026-12-19",
