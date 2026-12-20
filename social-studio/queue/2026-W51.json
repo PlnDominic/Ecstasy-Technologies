@@ -201,8 +201,17 @@
       "caption": "If you run a hotel, know this: guests look first. 🏨\n\nRoyalhome Comfort Hotel's website, built by Ecstasy Technologies, shows real rooms with the price per night, a full photo gallery, and the phone number and location, easy to find.\n\nSave this for later.\n💬 WhatsApp: +233 54 285 5399\n🌐 www.ecstasytechnologies.com\n\n#GhanaTech #WebDesignGhana #HotelsInGhana #EcstasyTechnologies #GhanaBusiness",
       "approved": true,
       "privacy_level": "PUBLIC_TO_EVERYONE",
-      "status": "pending",
-      "posted": {}
+      "status": "posted",
+      "posted": {
+        "tiktok": {
+          "job_id": "ed18260a-544d-4fc5-999b-91d172b33b0c",
+          "platform_post_id": "v_pub_url~v2-1.7721460903102875668"
+        },
+        "instagram": {
+          "job_id": "d133a984-2689-4bbe-b1d3-dcf8e6c3aba9",
+          "url": "https://www.instagram.com/reel/DhLl5KbyLL0/"
+        }
+      }
     }
   ]
 }
