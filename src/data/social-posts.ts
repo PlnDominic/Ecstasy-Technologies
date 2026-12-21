@@ -379,6 +379,26 @@ export const socialPosts: SocialPost[] = [
     id: 'how-to-start-your-business-website',
     text: 'How to start your business website: list what you sell, add clear photos, show prices where you can, and put your WhatsApp number on every page. We can build it. #WebDevelopment',
   },
+  {
+    id: 'new-year-website-resolution',
+    text: 'New year, new website? Before January, update your prices, your photos and your contact details so customers start the year seeing the right information. #NewYear',
+  },
+  {
+    id: 'pov-customer-checks-you-online',
+    text: 'POV: a new customer hears about your business and searches for you online. What do they find? Make sure it is a clear website, not an empty page.',
+  },
+  {
+    id: 'if-you-sell-services-know-this',
+    text: 'If you sell a service, know this: people want to see what you offer, what it costs or how to ask, and how to reach you. Put all three on one page. #WebDesign',
+  },
+  {
+    id: 'why-people-leave-a-website',
+    text: 'Why do people leave a website? They cannot find what they came for. Fewer menu items, clear buttons and one WhatsApp link often fix more than a redesign.',
+  },
+  {
+    id: 'how-to-prepare-for-busy-season',
+    text: 'How to prepare your website for a busy season: check it on your phone, confirm your prices, test your order or booking button, and add your WhatsApp number. www.ecstasytechnologies.com',
+  },
 ];
 
 // Picks the same entry all day, deterministically, no matter how many
