@@ -14,7 +14,7 @@ claude --agent lead-researcher
 Then ask, for example: "Find 5 salons in Atonsu" or "Check whether Example Cake Shop still has no website".
 Inside a normal Claude Code session you can also say "Use the lead-researcher to find 5 salons in Atonsu".
 
-Paste its list into Tagett's Import box to add the leads you want. This copy does not read Tagett, so it
+To add its leads, open ContentBot in Tagett, press "Paste leads" and paste the list. This copy does not read Tagett, so it
 cannot skip businesses you already have. The copy in the Tagett repository can.
 
 ## Its parts
