@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import SharedLayout from '@/components/SharedLayout';
+import ProjectImage from '@/components/ProjectImage';
 import ProjectModal from '@/components/ProjectModal';
 import projectsData from '../../../data/projects.json';
 
@@ -16,32 +17,6 @@ const FILTERS = ['All', 'Website', 'Web Application', 'Mobile App', 'Business So
 // Derived from the actual project list rather than hardcoded, so the count
 // on the page can't drift out of sync as new projects are added.
 const PROJECT_COUNT = PROJECTS.length;
-
-function ProjectImage({ src, alt }: { src: string; alt: string }) {
-  const [failed, setFailed] = useState(false)
-  if (!src || failed) {
-    return (
-      <div style={{
-        width: '100%', height: '100%',
-        background: 'linear-gradient(135deg, #111 0%, #1a1a1a 100%)',
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-      }}>
-        <span style={{ color: '#333', fontSize: '12px', fontFamily: 'monospace', letterSpacing: '0.05em' }}>
-          [ preview soon ]
-        </span>
-      </div>
-    )
-  }
-  // Plain <img> - bypasses Next.js /_next/image optimizer (avoids Vercel quota)
-  return (
-    <img
-      src={src}
-      alt={alt}
-      onError={() => setFailed(true)}
-      style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-    />
-  )
-}
 
 export default function ProjectsClient() {
   const [activeFilter, setActiveFilter] = useState<string>('All');
@@ -92,14 +67,14 @@ export default function ProjectsClient() {
 
           {/* ── Project grid ── */}
           <div className="ip-proj-grid" style={{ marginBottom: 'clamp(3rem, 5vw, 5rem)' }}>
-            {filteredProjects.map(project => (
+            {filteredProjects.map((project, index) => (
               <div
                 key={project.id}
                 className="ip-proj-card"
                 onClick={() => handleProjectClick(project)}
               >
                 <div className="ip-proj-img-wrap">
-                  <ProjectImage src={project.image} alt={project.title} />
+                  <ProjectImage src={project.image} alt={project.title} size="card" eager={index < 3} />
                 </div>
                 <div className="ip-proj-info">
                   <span className="ip-cat-badge">{project.category}</span>
