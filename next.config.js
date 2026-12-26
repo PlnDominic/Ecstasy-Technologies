@@ -44,6 +44,10 @@ const nextConfig = {
   async headers() {
     return [
       {
+        source: '/project-thumbs/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' }],
+      },
+      {
         source: '/:path*',
         headers: [
           { key: 'Content-Security-Policy', value: contentSecurityPolicy },
