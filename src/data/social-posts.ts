@@ -399,6 +399,26 @@ export const socialPosts: SocialPost[] = [
     id: 'how-to-prepare-for-busy-season',
     text: 'How to prepare your website for a busy season: check it on your phone, confirm your prices, test your order or booking button, and add your WhatsApp number. www.ecstasytechnologies.com',
   },
+  {
+    id: 'start-2027-with-clear-website',
+    text: 'Start 2027 with one clear goal for your website: make it easy for a customer to take the next step. One button, one WhatsApp link, one clear price. #NewYear',
+  },
+  {
+    id: 'pov-you-reply-to-same-question-daily',
+    text: 'POV: you answer the same three customer questions every day. Put the answers on your website once and let it work while you do the real job.',
+  },
+  {
+    id: 'if-you-take-bookings-know-this',
+    text: 'If you take bookings, know this: every extra step loses a customer. Show your services, show your times, and add a Book Now button they can find in two seconds.',
+  },
+  {
+    id: 'nobody-tells-you-photos-matter',
+    text: 'Nobody tells you how much clear photos change a website. Good pictures of your work or your products make people trust you before they message you. #WebDesign',
+  },
+  {
+    id: 'how-to-pick-a-web-developer',
+    text: 'How to pick a web developer: ask to see live websites they built, ask who will update it after launch, and ask how customers will contact you. We are happy to answer all three.',
+  },
 ];
 
 // Picks the same entry all day, deterministically, no matter how many
